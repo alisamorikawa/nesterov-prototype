@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<defs>
+  <linearGradient id="biz-property-side" x2=".35" y2="1"><stop offset="0" stop-color="#4595ed"/><stop offset="1" stop-color="#1752bc"/></linearGradient>
+  <linearGradient id="biz-property-office" x2=".35" y2="1"><stop offset="0" stop-color="#8ae5ff"/><stop offset="0.5" stop-color="#45b4ff"/><stop offset="1" stop-color="#2583e5"/></linearGradient>
+  <linearGradient id="biz-property-gold" x2=".35" y2="1"><stop offset="0" stop-color="#fff188"/><stop offset="0.5" stop-color="#ffbe29"/><stop offset="1" stop-color="#f38808"/></linearGradient>
+  <radialGradient id="biz-property-shadow"><stop stop-color="#204d92" stop-opacity=".26"/><stop offset="1" stop-color="#204d92" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="40" cy="70" rx="33" ry="7" fill="url(#biz-property-shadow)"/>
+<rect x="9" y="12" width="43" height="55" rx="4" fill="url(#biz-property-side)"/>
+<rect x="9" y="12" width="34" height="55" rx="4" fill="url(#biz-property-office)"/>
+<rect x="7" y="9" width="47" height="7" rx="3" fill="url(#biz-property-side)"/>
+<path d="M19 25h3m8 0h3m-14 10h3m8 0h3M19 45h3m8 0h3" stroke="#eeffff" stroke-width="6" stroke-linecap="round"/>
+<path d="M20 67V56q0-2 2-2h8q2 0 2 2v11" fill="#1357af"/>
+<g transform="rotate(42 56 48)">
+  <path d="M51 47h10v12h6v6h-6v4h5v6H51Z" fill="#cb700a"/>
+  <path d="M51 45h9v12h6v6h-6v4h5v6H51Z" fill="url(#biz-property-gold)"/>
+  <path d="M53 51v19" stroke="#ffe88c" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="56" cy="38" r="14.5" fill="#d97709"/>
+  <circle cx="56" cy="36" r="14.5" fill="url(#biz-property-gold)"/>
+  <circle cx="56" cy="35" r="6.8" fill="#db850b"/>
+  <circle cx="56" cy="36.5" r="6.1" fill="#fff"/>
+  <path d="M44 34q1-8 10-10" fill="none" stroke="#fff7b2" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+</svg>

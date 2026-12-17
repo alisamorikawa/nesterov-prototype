@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<defs>
+  <linearGradient id="family-wall" x2=".35" y2="1"><stop offset="0" stop-color="#fff4d5"/><stop offset="0.5" stop-color="#ffce70"/><stop offset="1" stop-color="#ffad45"/></linearGradient>
+  <linearGradient id="family-roof" x2=".35" y2="1"><stop offset="0" stop-color="#6bd7ff"/><stop offset="0.5" stop-color="#328efc"/><stop offset="1" stop-color="#1c59ce"/></linearGradient>
+  <linearGradient id="family-heart" x2=".35" y2="1"><stop offset="0" stop-color="#ff8d79"/><stop offset="0.5" stop-color="#ff514a"/><stop offset="1" stop-color="#e32b41"/></linearGradient>
+  <radialGradient id="family-shadow"><stop stop-color="#204d92" stop-opacity=".26"/><stop offset="1" stop-color="#204d92" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="40" cy="70" rx="33" ry="7" fill="url(#family-shadow)"/>
+<rect x="53" y="14" width="10" height="23" rx="2.5" fill="#286bd9"/>
+<path d="M14 34 40 11l26 23v29q0 6-6 6H20q-6 0-6-6Z" fill="url(#family-wall)"/>
+<path d="M14 34 40 11l26 23v10L40 22 14 44Z" fill="#dc7d39" opacity=".52"/>
+<path d="M10 35 38 11q2-2 4 0l28 24" fill="none" stroke="url(#family-roof)" stroke-width="10" stroke-linecap="round"/>
+<path d="M9 33 38 9q2-2 4 0l27 23" fill="none" stroke="#b1ebff" opacity=".63" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M40 61C34 56 24 50 24 42c0-9 11-13 16-5 5-8 16-4 16 5 0 8-10 14-16 19Z" fill="#e06925" opacity=".42"/>
+<path d="M40 58C34 53 24 47 24 39c0-9 11-13 16-5 5-8 16-4 16 5 0 8-10 14-16 19Z" fill="url(#family-heart)"/>
+<path d="M28 39q.5-4 5-4.5" fill="none" stroke="#ffd0c0" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

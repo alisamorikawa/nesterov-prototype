@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<defs>
+  <linearGradient id="road-asphalt" x2=".35" y2="1"><stop offset="0" stop-color="#91aeca"/><stop offset="0.5" stop-color="#475e7c"/><stop offset="1" stop-color="#334869"/></linearGradient>
+  <linearGradient id="road-cone" x2=".35" y2="1"><stop offset="0" stop-color="#ffcf52"/><stop offset="0.5" stop-color="#ff8422"/><stop offset="1" stop-color="#ef4711"/></linearGradient>
+  <linearGradient id="road-base" x2=".35" y2="1"><stop offset="0" stop-color="#ff9a28"/><stop offset="1" stop-color="#f65316"/></linearGradient>
+  <radialGradient id="road-shadow"><stop stop-color="#204d92" stop-opacity=".26"/><stop offset="1" stop-color="#204d92" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="40" cy="70" rx="33" ry="7" fill="url(#road-shadow)"/>
+<path fill="#293d65" d="M5 61 24 17h17l19 46q1 4-4 4H9q-5 0-4-6"/>
+<path fill="url(#road-asphalt)" d="M5 60 23 16q1-3 4-3h11q3 0 4 3l18 44q1 4-4 4H9q-5 0-4-4"/>
+<path d="m11 61 16-45m27 45L38 16" stroke="#baddfa" stroke-width="2.2" stroke-linecap="round"/>
+<path fill="#fff" d="M31.5 16h2l.3 6h-2.6zm-.6 11h3.2l.4 10h-4zm-.7 17h4.6l.7 16h-6Z"/>
+<rect x="41" y="61" width="34" height="9" rx="3.5" fill="#c94d1f"/>
+<rect x="41" y="59" width="34" height="8" rx="3.5" fill="url(#road-base)"/>
+<path fill="url(#road-cone)" d="M55 28q3-4 6 0l10 34q-13 4-26 0Z"/>
+<path fill="#fff" d="M52.7 36q5.3 1 10.6 0l1.9 6.5q-7.2 1.4-14.4 0zM49 49q9 2 18 0l2 7q-11 2.4-22 0Z"/>
+</svg>

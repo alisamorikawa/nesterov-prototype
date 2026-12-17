@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140">
+  <defs>
+    <radialGradient id="cal-shadow">
+      <stop stop-color="#215fc5" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#215fc5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cal-back" x2=".28" y2="1">
+      <stop stop-color="#519ff7"/><stop offset="1" stop-color="#1b58c9"/>
+    </linearGradient>
+    <linearGradient id="cal-cover" x2=".72" y2="1">
+      <stop stop-color="#65d1ff"/><stop offset=".54" stop-color="#359eff"/><stop offset="1" stop-color="#206be6"/>
+    </linearGradient>
+    <linearGradient id="cal-paper" x2=".22" y2="1">
+      <stop stop-color="#fff"/><stop offset=".6" stop-color="#f8fcff"/><stop offset="1" stop-color="#dfefff"/>
+    </linearGradient>
+    <linearGradient id="cal-ring">
+      <stop stop-color="#d6e8fe"/><stop offset=".27" stop-color="#fff"/><stop offset=".66" stop-color="#d4e6f9"/><stop offset="1" stop-color="#8ba9d5"/>
+    </linearGradient>
+    <linearGradient id="cal-badge" x2=".45" y2="1">
+      <stop stop-color="#70ebce"/><stop offset=".42" stop-color="#2ed1b4"/><stop offset="1" stop-color="#00a698"/>
+    </linearGradient>
+    <g id="cal-loop">
+      <circle cy="36" r="7.5" fill="#1153bb" opacity=".8"/>
+      <rect x="-4" y="13" width="10" height="27" rx="5" fill="#0543a8" opacity=".38"/>
+      <rect x="-5" y="10" width="10" height="28" rx="5" fill="url(#cal-ring)"/>
+      <path d="M-2 17v12" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <ellipse cx="70" cy="122" rx="61" ry="11" fill="url(#cal-shadow)"/>
+  <g transform="rotate(-7 66 70)">
+    <rect x="14" y="23" width="104" height="96" rx="13" fill="url(#cal-back)"/>
+    <rect x="17" y="38" width="98" height="77" rx="10" fill="#8bbaf0"/>
+    <rect x="17" y="35" width="98" height="77" rx="10" fill="#d6ecff"/>
+    <rect x="17" y="33" width="98" height="76" rx="10" fill="#a5cbf6"/>
+    <rect x="17" y="32" width="98" height="74" rx="10" fill="url(#cal-paper)"/>
+    <path d="M17 49h98v6H17z" fill="#c9e6ff"/>
+    <path d="M14 51V34q0-13 13-13h78q13 0 13 13v17Z" fill="url(#cal-cover)"/>
+    <path d="M16 33q1-10 11-10h78q8 0 10 7" fill="none" stroke="#a1e8ff" stroke-width="2" opacity=".72"/>
+    <use href="#cal-loop" x="37"/><use href="#cal-loop" x="66"/><use href="#cal-loop" x="95"/>
+    <g fill="#a1cbf6">
+      <rect x="29" y="62" width="13" height="12" rx="3.5"/>
+      <rect x="49" y="62" width="13" height="12" rx="3.5"/>
+      <rect x="69" y="62" width="13" height="12" rx="3.5" fill="#ffb632"/>
+      <rect x="89" y="62" width="13" height="12" rx="3.5"/>
+      <rect x="29" y="82" width="13" height="12" rx="3.5"/>
+      <rect x="49" y="82" width="13" height="12" rx="3.5"/>
+      <rect x="69" y="82" width="13" height="12" rx="3.5"/>
+    </g>
+  </g>
+  <circle cx="105" cy="103" r="23" fill="#0c699c" opacity=".2"/>
+  <circle cx="107" cy="103" r="22" fill="#008c8d"/>
+  <circle cx="107" cy="100" r="22" fill="url(#cal-badge)"/>
+  <path d="M90 90q6-10 18-10" fill="none" stroke="#adfff1" stroke-width="2.4" stroke-linecap="round" opacity=".76"/>
+  <path d="m96 101 7 7 15-16" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

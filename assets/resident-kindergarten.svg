@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<defs>
+  <linearGradient id="kindergarten-blue" x2=".35" y2="1"><stop offset="0" stop-color="#78d5ff"/><stop offset="0.5" stop-color="#309dfc"/><stop offset="1" stop-color="#1663dd"/></linearGradient>
+  <linearGradient id="kindergarten-green" x2=".35" y2="1"><stop offset="0" stop-color="#75eed0"/><stop offset="0.5" stop-color="#21c4a0"/><stop offset="1" stop-color="#029488"/></linearGradient>
+  <linearGradient id="kindergarten-gold" x2=".35" y2="1"><stop offset="0" stop-color="#ffed8c"/><stop offset="0.5" stop-color="#ffc332"/><stop offset="1" stop-color="#f29114"/></linearGradient>
+  <linearGradient id="kindergarten-red" x2=".35" y2="1"><stop offset="0" stop-color="#ff9985"/><stop offset="0.5" stop-color="#ff5e49"/><stop offset="1" stop-color="#df354a"/></linearGradient>
+  <radialGradient id="kindergarten-shadow"><stop stop-color="#204d92" stop-opacity=".26"/><stop offset="1" stop-color="#204d92" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="40" cy="70" rx="33" ry="7" fill="url(#kindergarten-shadow)"/>
+<rect x="10" y="51" width="60" height="18" rx="9" fill="url(#kindergarten-blue)"/>
+<path d="M16 56q1-1.7 5-1.7h7" stroke="#fff" opacity=".55" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<rect x="15" y="38" width="50" height="16" rx="8" fill="url(#kindergarten-green)"/>
+<path d="M21 43q1-1.7 5-1.7h7" stroke="#fff" opacity=".55" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<rect x="20" y="25" width="40" height="16" rx="8" fill="url(#kindergarten-gold)"/>
+<path d="M26 30q1-1.7 5-1.7h7" stroke="#fff" opacity=".55" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<circle cx="40" cy="17.5" r="10.8" fill="url(#kindergarten-red)"/>
+<ellipse cx="36" cy="14" rx="3.4" ry="2.3" fill="#ffdad5" transform="rotate(-35 36 14)"/>
+</svg>

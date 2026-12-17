@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<defs>
+  <linearGradient id="biz-procurement-board" x2=".35" y2="1"><stop offset="0" stop-color="#85d7ff"/><stop offset="0.5" stop-color="#3a9dff"/><stop offset="1" stop-color="#1e5bcb"/></linearGradient>
+  <linearGradient id="biz-procurement-paper" x2=".35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f4faff"/><stop offset="1" stop-color="#d2e9ff"/></linearGradient>
+  <linearGradient id="biz-procurement-clip" x2=".35" y2="1"><stop offset="0" stop-color="#ffdf73"/><stop offset="0.5" stop-color="#ffa51b"/><stop offset="1" stop-color="#ee7416"/></linearGradient>
+  <linearGradient id="biz-procurement-badge" x2=".35" y2="1"><stop offset="0" stop-color="#7bf0c4"/><stop offset="0.5" stop-color="#1dcc9d"/><stop offset="1" stop-color="#029587"/></linearGradient>
+  <radialGradient id="biz-procurement-shadow"><stop stop-color="#204d92" stop-opacity=".26"/><stop offset="1" stop-color="#204d92" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="40" cy="70" rx="33" ry="7" fill="url(#biz-procurement-shadow)"/>
+<g transform="rotate(-7 38 40)">
+  <rect x="12" y="12" width="49" height="58" rx="7" fill="#164fac"/>
+  <rect x="12" y="10" width="49" height="58" rx="7" fill="url(#biz-procurement-board)"/>
+  <rect x="17" y="17" width="39" height="46" rx="3" fill="url(#biz-procurement-paper)"/>
+  <rect x="24" y="13" width="25" height="10" rx="3" fill="#2b68ab" opacity=".18"/>
+  <path d="M30 11a6.5 6.5 0 0 1 13 0h3q3 0 3 3v4q0 3-3 3H27q-3 0-3-3v-4q0-3 3-3Z" fill="url(#biz-procurement-clip)"/>
+  <circle cx="36.5" cy="11" r="2.7" fill="#2676c5"/>
+  <path d="M24 30h2m-2 10h2m-2 10h2" stroke="#418deb" stroke-width="5" stroke-linecap="round"/>
+  <path d="M34 30h14M34 40h14M34 50h6" stroke="#92bfed" stroke-width="4" stroke-linecap="round"/>
+</g>
+<circle cx="57" cy="56" r="16" fill="#008577"/>
+<circle cx="57" cy="54" r="16" fill="url(#biz-procurement-badge)"/>
+<path d="m49 54 6 6 10-12" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

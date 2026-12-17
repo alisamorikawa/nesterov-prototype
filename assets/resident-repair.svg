@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<defs>
+  <linearGradient id="repair-steel" x2=".35" y2="1"><stop offset="0" stop-color="#d3eeff"/><stop offset="0.5" stop-color="#8db7d7"/><stop offset="1" stop-color="#537599"/></linearGradient>
+  <linearGradient id="repair-grip" x2=".35" y2="1"><stop offset="0" stop-color="#ffd364"/><stop offset="0.5" stop-color="#ff982a"/><stop offset="1" stop-color="#f35b15"/></linearGradient>
+  <linearGradient id="repair-tool" x2=".35" y2="1"><stop offset="0" stop-color="#79d8ff"/><stop offset="0.5" stop-color="#349bfa"/><stop offset="1" stop-color="#145dd0"/></linearGradient>
+  <radialGradient id="repair-shadow"><stop stop-color="#204d92" stop-opacity=".26"/><stop offset="1" stop-color="#204d92" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="40" cy="70" rx="33" ry="7" fill="url(#repair-shadow)"/>
+<g transform="rotate(-45 40 40)">
+  <path fill="url(#repair-steel)" d="M36 0h8l1 11-2 5v21h-6V16l-2-5Z"/>
+  <rect x="31" y="38" width="18" height="40" rx="8" fill="url(#repair-grip)"/>
+  <path d="M35 50v18m9-18v18" stroke="#c25117" opacity=".46" stroke-width="3" stroke-linecap="round"/>
+  <rect x="29" y="37" width="22" height="7" rx="3.5" fill="#ffb535"/>
+</g>
+<g transform="rotate(45 40 40)">
+  <path fill="#2352a2" d="M32 21h16v48a8 8 0 0 1-16 0Z"/>
+  <path fill="url(#repair-tool)" d="M32 19h16v48a8 8 0 0 1-16 0Z"/>
+  <path d="M36 29v28" stroke="#b2ecff" stroke-width="3" opacity=".72" stroke-linecap="round"/>
+  <circle cx="40" cy="67" r="3.4" fill="#e3f7ff"/>
+  <path d="M34 1v13l6 4 6-4V1a14 14 0 1 1-12 0Z" fill="url(#repair-steel)"/>
+  <path d="M30 8q-5 11 7 15" stroke="#e6f8ff" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+</g>
+</svg>

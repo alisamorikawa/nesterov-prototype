@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<defs>
+  <linearGradient id="biz-investment-base" x2=".35" y2="1"><stop offset="0" stop-color="#b3ed74"/><stop offset="0.5" stop-color="#4ecb70"/><stop offset="1" stop-color="#079966"/></linearGradient>
+  <linearGradient id="biz-investment-wall" x2=".35" y2="1"><stop offset="0" stop-color="#99e5ff"/><stop offset="0.5" stop-color="#54bbfa"/><stop offset="1" stop-color="#2884e5"/></linearGradient>
+  <linearGradient id="biz-investment-shade" x2=".35" y2="1"><stop offset="0" stop-color="#3a9ef0"/><stop offset="1" stop-color="#145cbb"/></linearGradient>
+  <linearGradient id="biz-investment-arrow" x2=".35" y2="1"><stop offset="0" stop-color="#6fe5b4"/><stop offset="0.5" stop-color="#0cc19d"/><stop offset="1" stop-color="#008b7b"/></linearGradient>
+  <linearGradient id="biz-investment-door" x2=".35" y2="1"><stop offset="0" stop-color="#ffdf70"/><stop offset="1" stop-color="#ff9d16"/></linearGradient>
+  <radialGradient id="biz-investment-shadow"><stop stop-color="#204d92" stop-opacity=".26"/><stop offset="1" stop-color="#204d92" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="40" cy="70" rx="33" ry="7" fill="url(#biz-investment-shadow)"/>
+<path d="M6 57h68v5q0 2-4 3l-27 7q-3 1-6 0l-27-7q-4-1-4-3Z" fill="#008464"/>
+<path d="m8 55 29-8q3-1 6 0l29 8q5 2 0 4l-29 9q-3 1-6 0L8 59q-5-2 0-4Z" fill="url(#biz-investment-base)"/>
+<path d="m15 43 12-9 12 4 5-6 11 4 6-7 6 2v23l-11 5-41-1Z" fill="url(#biz-investment-shade)"/>
+<path d="M13 44 26 34q2-1 2 1v8l12-10q2-1 2 1v8l12-12q2-2 2 1v29H13Z" fill="url(#biz-investment-wall)"/>
+<path d="M13 44 26 34m2 9 12-10m2 9 12-12" fill="none" stroke="#bfeeff" stroke-width="2" stroke-linecap="round"/>
+<path d="M20 50h2m8 0h2" stroke="#edfaff" stroke-width="5" stroke-linecap="round"/>
+<path d="M38 60V49q0-2 2-2h8q2 0 2 2v11Z" fill="url(#biz-investment-door)"/>
+<path d="m11 31 15-12 11 6 20-16" fill="none" stroke="url(#biz-investment-arrow)" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="m45 8 17-3q3 0 2 3l-5 16q-1 2-3 0L44 11q-2-2 1-3Z" fill="url(#biz-investment-arrow)"/>
+</svg>

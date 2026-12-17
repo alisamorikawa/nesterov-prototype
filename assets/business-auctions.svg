@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<defs>
+  <linearGradient id="biz-auctions-soil" x2=".35" y2="1"><stop offset="0" stop-color="#ffbd61"/><stop offset="1" stop-color="#b56028"/></linearGradient>
+  <linearGradient id="biz-auctions-grass" x2=".35" y2="1"><stop offset="0" stop-color="#aee65b"/><stop offset="0.5" stop-color="#52c64d"/><stop offset="1" stop-color="#099463"/></linearGradient>
+  <linearGradient id="biz-auctions-wood" x2=".35" y2="1"><stop offset="0" stop-color="#fba564"/><stop offset="0.5" stop-color="#c05c2b"/><stop offset="1" stop-color="#82332a"/></linearGradient>
+  <linearGradient id="biz-auctions-gold" x2=".35" y2="1"><stop offset="0" stop-color="#ffed8e"/><stop offset="0.5" stop-color="#ffb71d"/><stop offset="1" stop-color="#e7830c"/></linearGradient>
+  <radialGradient id="biz-auctions-shadow"><stop stop-color="#204d92" stop-opacity=".26"/><stop offset="1" stop-color="#204d92" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="40" cy="70" rx="33" ry="7" fill="url(#biz-auctions-shadow)"/>
+<path fill="url(#biz-auctions-soil)" d="M5 53h55v7q0 2-3 3L35 73q-3 1-6 0L8 63q-3-1-3-3Z"/>
+<path fill="#92502e" opacity=".44" d="M32 63 60 53v7q0 2-3 3L35 73l-3 1Z"/>
+<path fill="#0b8d5c" d="M5 52h55v4q0 2-3 3L35 69q-3 1-6 0L8 59q-3-1-3-3Z"/>
+<path fill="url(#biz-auctions-grass)" d="m7 51 22-10q3-1 6 0l23 10q4 2 0 4L35 65q-3 1-6 0L7 55q-4-2 0-4"/>
+<path d="m15 48 28 13M21 61l28-13" stroke="#dcffa2" stroke-width="2.3" fill="none"/>
+<g transform="rotate(32 31 28)">
+  <rect x="34" y="23.5" width="43" height="10" rx="5" fill="#823523"/>
+  <rect x="34" y="22.5" width="43" height="9" rx="4.5" fill="url(#biz-auctions-wood)"/>
+  <rect x="42" y="21" width="6" height="13" rx="2" fill="url(#biz-auctions-gold)"/>
+  <rect x="19" y="11" width="24" height="33" rx="4" fill="url(#biz-auctions-wood)"/>
+  <path d="M25 21v12" stroke="#ffbd83" stroke-width="3" stroke-linecap="round" opacity=".64"/>
+  <rect x="17" y="13" width="28" height="6" rx="2.5" fill="url(#biz-auctions-gold)"/>
+  <rect x="17" y="35" width="28" height="6" rx="2.5" fill="url(#biz-auctions-gold)"/>
+  <rect x="15" y="7" width="32" height="8" rx="3.5" fill="url(#biz-auctions-wood)"/>
+  <rect x="15" y="39" width="32" height="8" rx="3.5" fill="url(#biz-auctions-wood)"/>
+</g>
+</svg>

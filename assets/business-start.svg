@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<defs>
+  <linearGradient id="biz-start-wall" x2=".35" y2="1"><stop offset="0" stop-color="#fff4d5"/><stop offset="0.5" stop-color="#ffce70"/><stop offset="1" stop-color="#ffad45"/></linearGradient>
+  <linearGradient id="biz-start-red" x2=".35" y2="1"><stop offset="0" stop-color="#ff9a80"/><stop offset="0.5" stop-color="#ff604a"/><stop offset="1" stop-color="#e13743"/></linearGradient>
+  <linearGradient id="biz-start-cream" x2=".35" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fff1d6"/><stop offset="1" stop-color="#ffdfac"/></linearGradient>
+  <linearGradient id="biz-start-glass" x2=".35" y2="1"><stop offset="0" stop-color="#86e4ff"/><stop offset="0.5" stop-color="#37a5fc"/><stop offset="1" stop-color="#2075d4"/></linearGradient>
+  <linearGradient id="biz-start-plus" x2=".35" y2="1"><stop offset="0" stop-color="#58ebc3"/><stop offset="0.5" stop-color="#0bbda1"/><stop offset="1" stop-color="#029383"/></linearGradient>
+  <radialGradient id="biz-start-shadow"><stop stop-color="#204d92" stop-opacity=".26"/><stop offset="1" stop-color="#204d92" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="40" cy="70" rx="33" ry="7" fill="url(#biz-start-shadow)"/>
+<rect x="11" y="24" width="54" height="43" rx="5" fill="#dc8239"/>
+<rect x="11" y="21" width="54" height="43" rx="4" fill="url(#biz-start-wall)"/>
+<rect x="17" y="38" width="23" height="19" rx="2.5" fill="#fff7db"/>
+<rect x="19" y="40" width="19" height="15" rx="1" fill="url(#biz-start-glass)"/>
+<path d="m22 50 7-7m0 8 5-5" stroke="#dcf7ff" stroke-width="2.4" stroke-linecap="round"/>
+<path fill="#fff7db" d="M44 64V41q0-3 3-3h10q3 0 3 3v23Z"/>
+<path fill="url(#biz-start-glass)" d="M46 64V40h12v24Z"/>
+<path fill="#b35128" opacity=".32" d="M11 28h54v10q-4 0-8-4-6 7-13 0-6 7-12 0-6 7-13 0-3 4-8 4Z"/>
+<path fill="url(#biz-start-red)" d="m6 27 7-12q2-4 6-4h38q4 0 6 4l7 12v2c0 8-11 9-13 2q-6 7-13 0c-1 6-11 6-12 0q-6 7-13 0C17 38 6 37 6 29Z"/>
+<path fill="url(#biz-start-cream)" d="M19 27 24 11h10l-2 16v2a6.5 6.5 0 0 1-13 0Zm25 0-2-16h10l5 16v2a6.5 6.5 0 0 1-13 0Z"/>
+<path d="M7 27h62" stroke="#fff" opacity=".4" stroke-width="1.8"/>
+<circle cx="60" cy="58" r="13" fill="#008b84"/>
+<circle cx="60" cy="56" r="13" fill="url(#biz-start-plus)"/>
+<path d="M60 50v12m-6-6h12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</svg>

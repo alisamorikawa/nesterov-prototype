@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<defs>
+  <linearGradient id="biz-support-cuff" x2=".35" y2="1"><stop offset="0" stop-color="#7adeff"/><stop offset="0.5" stop-color="#349bfc"/><stop offset="1" stop-color="#1b58d1"/></linearGradient>
+  <linearGradient id="biz-support-hand" x2=".35" y2="1"><stop offset="0" stop-color="#ffe2b7"/><stop offset="0.5" stop-color="#ffb67c"/><stop offset="1" stop-color="#f68b57"/></linearGradient>
+  <linearGradient id="biz-support-coin" x2=".35" y2="1"><stop offset="0" stop-color="#fff28f"/><stop offset="0.5" stop-color="#ffc93b"/><stop offset="1" stop-color="#f69514"/></linearGradient>
+  <linearGradient id="biz-support-leaf" x2=".35" y2="1"><stop offset="0" stop-color="#b2ee62"/><stop offset="0.5" stop-color="#41ca64"/><stop offset="1" stop-color="#0c9965"/></linearGradient>
+  <radialGradient id="biz-support-shadow"><stop stop-color="#204d92" stop-opacity=".26"/><stop offset="1" stop-color="#204d92" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="40" cy="70" rx="33" ry="7" fill="url(#biz-support-shadow)"/>
+<path d="M39 30V17" stroke="#149d66" stroke-width="4" stroke-linecap="round"/>
+<path d="M39 22C26 24 21 17 20 9c11-1 19 2 19 13Zm0-4C40 8 48 5 58 6c-2 10-9 15-19 12Z" fill="url(#biz-support-leaf)"/>
+<circle cx="39" cy="37" r="15" fill="#e88511"/>
+<circle cx="39" cy="35" r="15" fill="url(#biz-support-coin)"/>
+<circle cx="39" cy="35" r="10.5" fill="none" stroke="#e78a0e" stroke-width="2"/>
+<path d="M27 33a12 12 0 0 1 11-10" fill="none" stroke="#fff7bd" stroke-width="2.5" stroke-linecap="round"/>
+<path d="m39 28 2.4 4.6 4.6 2.4-4.6 2.4L39 42l-2.4-4.6L32 35l4.6-2.4Z" fill="#fff3ac"/>
+<path d="m14 48 7-3q4-2 8-1l17 5c5 1 5 6 2 8l17-10c7-4 11 3 6 7L51 67q-5 3-12 1l-17-5-8 1Z" fill="#d87944"/>
+<path d="m14 46 7-3q4-2 8-1l17 5c5 1 5 6 2 8l17-10c7-4 11 3 6 7L51 65q-5 3-12 1l-17-5-8 1Z" fill="url(#biz-support-hand)"/>
+<path d="m32 51 12 4q3 1 5-1" fill="none" stroke="#df8650" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="7" y="41" width="14" height="27" rx="4" fill="url(#biz-support-cuff)" transform="rotate(-8 14 54)"/>
+<circle cx="15" cy="61.5" r="2" fill="#f3fbff"/>
+</svg>

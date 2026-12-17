@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<defs>
+  <linearGradient id="water-drop" x2=".35" y2="1"><stop offset="0" stop-color="#75edff"/><stop offset="0.5" stop-color="#248ffc"/><stop offset="1" stop-color="#185bdd"/></linearGradient>
+  <linearGradient id="water-glow" x2=".35" y2="1"><stop offset="0" stop-color="#a0f8ff"/><stop offset="1" stop-color="#53d6ff"/></linearGradient>
+  <radialGradient id="water-shadow"><stop stop-color="#204d92" stop-opacity=".26"/><stop offset="1" stop-color="#204d92" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="40" cy="70" rx="23" ry="7" fill="url(#water-shadow)"/>
+<path fill="url(#water-drop)" d="M37.7 7.5q2.3-3.1 4.6 0C48 16 64 33 64 45a24 24 0 0 1-48 0C16 33 32 16 37.7 7.5Z"/>
+<path fill="url(#water-glow)" opacity=".55" d="M19 48c4 11 27 18 42-7 2 14-9 24-21 24-11 0-19-7-21-17Z"/>
+<path d="M25 42q1-6 8-15" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" opacity=".92"/>
+<circle cx="26" cy="50.5" r="2.6" fill="#d7fbff"/>
+</svg>
