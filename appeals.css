@@ -1,0 +1,68 @@
+.appeal-demo, #appeal-form, #appeal-review, .appeal-field, .appeal-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  width: 100%;
+  gap: 20px;
+  line-height: 1.5;
+}
+.appeal-demo { container-type: inline-size }
+#appeal-title { scroll-margin-top: 24px }
+.panel .appeal-note {
+  background: var(--pale);
+  border-radius: 12px;
+  color: var(--ink);
+  padding: 14px 18px;
+  font-size: .94rem;
+}
+.appeal-field { gap: 6px }
+.appeal-field label, #appeal-review dt { font-weight: 750 }
+.appeal-field label span, .appeal-field small {
+  color: var(--muted);
+  font-size: .9rem;
+  font-weight: 500;
+}
+.appeal-field input, .appeal-field textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 11px 14px;
+  font: inherit;
+  color: var(--ink);
+  background: white;
+  border: 1px solid #879bb2;
+  border-radius: 10px;
+  scroll-margin-block: 96px;
+}
+.appeal-field textarea { resize: vertical; min-height: 130px }
+.appeal-field input:focus, .appeal-field textarea:focus { border-color: var(--blue) }
+.appeal-field [aria-invalid=true] { border-color: #ad2635 }
+.appeal-field .appeal-error { color: #a51f30; font-weight: 650 }
+#appeal-file { padding: 0; border: 0; text-overflow: ellipsis; font-size: .91rem }
+#appeal-file::file-selector-button {
+  padding: 11px 14px;
+  margin-right: 12px;
+  font: inherit;
+  font-weight: 700;
+  color: var(--blue);
+  background: var(--pale);
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.appeal-demo button { justify-self: start; max-width: 100%; min-height: 44px }
+#appeal-review dl { margin: 0 }
+#appeal-review dt { color: var(--muted); font-size: .9rem }
+#appeal-review dd { margin: 4px 0 0; white-space: pre-wrap; overflow-wrap: anywhere }
+#appeal-review dd + dt { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line) }
+.accessible .appeal-field :is(input,textarea), .accessible .appeal-note,
+.accessible #appeal-file::file-selector-button { border: 2px solid currentColor }
+.accessible #appeal-file { border: 0 }
+@container (min-width: 32rem) {
+  .appeal-pair { grid-template-columns: repeat(2, minmax(0,1fr)); align-items: start }
+}
+@container (max-width: 26rem) {
+  .appeal-demo .row button, #appeal-form > button { width: 100% }
+  .appeal-note { padding: 12px }
+  #appeal-form, .appeal-pair { gap: 16px }
+}

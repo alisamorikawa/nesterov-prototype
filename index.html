@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Администрация Нестеровского округа</title>
+  <link rel="icon" href="assets/crest.png">
+  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="appeals.css?v=11">
+  <script defer src="data.js?v=8"></script>
+  <script defer src="district.js?v=8"></script>
+  <script defer src="district-view.js?v=11"></script>
+  <script defer src="app.js?v=12"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="Нестеровский округ, на главную">
+        <img src="assets/crest.png" width="48" height="56" alt="">
+        <span>Нестеровский округ<small>Калининградская область</small></span>
+      </a>
+      <nav class="primary" aria-label="Основные разделы">
+        <a href="#home">Главная</a>
+        <a href="#residents">Жителям</a>
+        <a href="#administration">Администрация</a>
+        <a href="#district">Об округе</a>
+        <a href="#business">Бизнесу</a>
+        <a href="#documents">Документы</a>
+        <a href="#contacts">Контакты</a>
+        <a href="#appeals">Обращения</a>
+        <a href="#news">Новости</a>
+      </nav>
+      <div class="tools">
+        <button id="site-search" type="button" class="soft" aria-label="Поиск по сайту" title="Поиск по сайту"></button>
+        <button id="vision" class="soft" type="button" aria-pressed="false" aria-label="Версия для слабовидящих" title="Версия для слабовидящих">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12Q12 -4 22 12Q12 28 2 12Z"/><circle cx="12" cy="12" r="3.3"/></svg>
+        </button>
+        <button id="toggle" type="button" class="soft" aria-expanded="false" aria-controls="menu" aria-label="Меню" title="Меню" hidden>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6H21M3 12H21M3 18H21"/></svg><span>Меню</span>
+        </button>
+        <nav id="menu" aria-label="Основные разделы" hidden></nav>
+      </div>
+    </div>
+  </header>
+  <main id="content" class="wrap" tabindex="-1">
+    <noscript>Для работы поиска и навигации включите JavaScript или перейдите на <a href="https://admnesterov.ru/">официальный сайт</a>.</noscript>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div><strong>Администрация Нестеровского округа</strong>
+          <address>238010, Калининградская область, г. Нестеров, ул. Черняховского, д. 20</address>
+        </div>
+        <div><strong>Общая приёмная</strong>
+          <a href="tel:+74014422235">+7 (40144) 2-22-35</a>
+          <a href="mailto:admnesterov@gov39.ru">admnesterov@gov39.ru</a>
+        </div>
+        <nav aria-label="Полезные ссылки">
+          <a href="#residents">Жителям</a>
+          <a href="#administration">Администрация</a>
+          <a href="#district">Об округе</a>
+          <a href="#business">Бизнесу</a>
+          <a href="#contacts">Контакты отделов</a>
+          <a href="#administration?tab=visit">Личный приём</a>
+          <a href="#search">Поиск по сайту</a>
+        </nav>
+      </div>
+      <div class="signature"><span>Прототип сайта администрации Нестеровского округа</span>
+        <a href="https://admnesterov.ru/" target="_blank" rel="noopener">Официальный сайт администрации</a>
+      </div>
+    </div>
+  </footer>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
